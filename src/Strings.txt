@@ -1,0 +1,154 @@
+# id|Português|English|Español
+Minimize|Minimizar|Minimize|Minimizar
+Close|Fechar|Close|Cerrar
+Tools|Ferramentas|Tools|Herramientas
+Settings|Configurações|Settings|Configuración
+Preferences|Preferências|Preferences|Preferencias
+Theme|Tema|Theme|Tema
+Motion|Animações|Animations|Animaciones
+MotionAuto|Seguir o Windows|Follow Windows|Seguir Windows
+MotionOn|Ativadas|On|Activadas
+MotionOff|Desativadas|Off|Desactivadas
+SystemTheme|Seguir o sistema|Use system theme|Seguir el sistema
+Light|Claro|Light|Claro
+Dark|Escuro|Dark|Oscuro
+Language|Idioma do aplicativo|App language|Idioma de la aplicación
+ThemeTip|O tema do sistema acompanha a aparência dos aplicativos no Windows.|The system theme follows your Windows app colors.|El tema del sistema sigue los colores de las aplicaciones de Windows.
+FolderHeading|Pasta padrão|Default folder|Carpeta predeterminada
+DefaultSet|Definir como padrão|Set as default|Usar de forma predeterminada
+ChangeDefault|Alterar pasta padrão|Change default folder|Cambiar carpeta predeterminada
+ResetDefault|Restaurar Documentos\YAYTD|Restore Documents\YAYTD|Restaurar Documentos\YAYTD
+FolderDesc|A pasta padrão será usada quando você abrir o app. Você pode escolher outra para a sessão atual.|The default folder is used when you open the app. You can choose a different folder for the current session.|La carpeta predeterminada se usa al abrir la aplicación. Puedes elegir otra para la sesión actual.
+YouTubeLink|Link do YouTube|YouTube link|Enlace de YouTube
+OpenOnline|Abrir no YouTube|Open on YouTube|Abrir en YouTube
+LinkHint|Cole aqui o link do vídeo ou da música|Paste a video or music link here|Pega aquí el enlace del video o de la canción
+ClearLink|Limpar link|Clear link|Borrar enlace
+Paste|Colar|Paste|Pegar
+Format|Formato|Format|Formato
+Video|Vídeo|Video|Video
+WithAudio|Com áudio|With audio|Con audio
+Audio|Áudio|Audio|Audio
+MusicTypes|MP3 ou M4A|MP3 or M4A|MP3 o M4A
+Split|Separados|Separate files|Separados
+SplitSub|Vídeo e áudio à parte|Video and audio|Video y audio aparte
+VideoQuality|Qualidade do vídeo|Video quality|Calidad del video
+QualityInfo|Se a resolução não estiver disponível, o app prefere a mais alta abaixo dela.|If this resolution is unavailable, the app prefers the next lower one.|Si esta resolución no está disponible, la aplicación da prioridad a la siguiente inferior.
+File|Arquivo|File|Archivo
+MP4hint|MP4 com vídeo e áudio|MP4 with video and audio|MP4 con video y audio
+MKVhint|MKV com vídeo e áudio|MKV with video and audio|MKV con video y audio
+SplitHint|MKV sem som + áudio original|Silent MKV + original audio|MKV sin sonido + audio original
+Qhd|2,5K|2.5K|2,5K
+QhdFull|2,5K 1440p|2.5K 1440p|2,5K 1440p
+Rate|Qualidade do MP3|MP3 bitrate|Calidad del MP3
+AudioFormat|Formato do áudio|Audio format|Formato de audio
+AacHint|AAC · Melhor faixa M4A disponível|AAC · Best available M4A track|AAC · Mejor pista M4A disponible
+Dubs|Incluir dublagens|Include dubbed tracks|Incluir doblajes
+DubVideo|MKV com faixas de áudio por idioma|MKV with one audio track per language|MKV con una pista de audio por idioma
+DubAudio|Um MP3 por idioma|One MP3 per language|Un MP3 por idioma
+DubOff|Disponível nos modos Vídeo e MP3|Available for video and MP3|Disponible para video y MP3
+Folder|Pasta de download|Download folder|Carpeta de descargas
+Change|Alterar|Change|Cambiar
+OpenFolder|Abrir pasta|Open folder|Abrir carpeta
+GetVideo|Baixar vídeo|Download video|Descargar video
+GetAudio|Baixar áudio|Download audio|Descargar audio
+GetBoth|Baixar os dois arquivos|Download both files|Descargar ambos archivos
+GetMax|Baixar na máxima|Get best quality|Máxima calidad
+GetMaxHint|Baixar agora na maior resolução disponível, sem limite de 4K.|Download at the highest available resolution, even above 4K.|Descargar en la resolución más alta disponible, incluso superior a 4K.
+Cancel|Cancelar|Cancel|Cancelar
+Details|Ver detalhes  ›|View details  ›|Ver detalles  ›
+Log|Detalhes do download|Download details|Detalles de la descarga
+Copy|Copiar detalhes|Copy details|Copiar detalles
+Copied|Copiado|Copied|Copiado
+ConfirmClose|Cancelar o download e fechar o YAYTD?|Cancel the download and close YAYTD?|¿Cancelar la descarga y cerrar YAYTD?
+InProgress|Download em andamento|Download in progress|Descarga en curso
+Empty|A área de transferência está vazia.|The clipboard is empty.|El portapapeles está vacío.
+Invalid|Confira o link do YouTube.|Check the YouTube link.|Comprueba el enlace de YouTube.
+InvalidLink|Cole um link válido de vídeo do YouTube.|Paste a valid YouTube video link.|Pega un enlace válido de un video de YouTube.
+ReadError|Não foi possível ler a pasta salva.|Could not read the saved folder.|No se pudo leer la carpeta guardada.
+Destination|Destino|Destination|Destino
+PickDefault|Escolha a pasta padrão do YAYTD|Choose the default folder for YAYTD|Elige la carpeta predeterminada de YAYTD
+PickFolder|Escolha a pasta para este download|Choose a folder for this download|Elige una carpeta para esta descarga
+Changed|Pasta alterada. Use “Definir como padrão” para mantê-la.|Folder changed. Choose “Set as default” to keep it.|Carpeta cambiada. Pulsa «Usar de forma predeterminada» para conservarla.
+SavedFolder|Pasta padrão salva.|Default folder saved.|Carpeta predeterminada guardada.
+Available|Disponível|Available|Disponible
+Required|Instalação necessária|Required|Instalación necesaria
+Recommended|Recomendado|Recommended|Recomendado
+Ready|Pronto para baixar|Ready to download|Todo listo para descargar
+NeedTools|Abra Ferramentas para instalar o yt-dlp e o FFmpeg com FFprobe.|Open Tools to install yt-dlp and FFmpeg with FFprobe.|Abre Herramientas para instalar yt-dlp y FFmpeg con FFprobe.
+Install|Instalar com WinGet|Install with WinGet|Instalar con WinGet
+Check|Verificar novamente|Check again|Volver a comprobar
+CheckDone|Verificação concluída|Check complete|Comprobación completada
+InstallHelp|Use o WinGet ou coloque os executáveis na pasta tools ao lado do app. Os nomes acima abrem os sites oficiais.|Use WinGet or place the executables in the tools folder next to the app. Select a tool’s name to visit its official site.|Usa WinGet o coloca los ejecutables en la carpeta tools junto a la aplicación. Pulsa el nombre de una herramienta para abrir su sitio oficial.
+YtInfo|Lê o link, lista as resoluções e os idiomas disponíveis e baixa as faixas que você escolhe.|Reads the link, lists available resolutions and languages, and downloads the tracks you select.|Lee el enlace, muestra las resoluciones y los idiomas disponibles y descarga las pistas que elijas.
+FFInfo|Junta ou separa vídeo e áudio, converte músicas para MP3 e cria vídeos MKV com vários idiomas.|Combines or separates video and audio, converts music to MP3 and creates multilingual MKV files.|Une o separa el video y el audio, convierte música a MP3 y crea archivos MKV con varios idiomas.
+ProbeInfo|Vem com o FFmpeg. Identifica o formato da faixa de áudio para salvá-la separadamente sem recodificar.|Comes with FFmpeg. Identifies the audio format so the app can save the track separately without re-encoding it.|Se incluye con FFmpeg. Identifica el formato de audio para guardar la pista por separado sin volver a codificarla.
+DenoInfo|Executa o JavaScript que o yt-dlp usa para interpretar o player do YouTube. Sem ele, alguns formatos podem ficar indisponíveis.|Runs the JavaScript yt-dlp uses to interpret the YouTube player. Some formats may be unavailable without it.|Ejecuta el JavaScript que usa yt-dlp para interpretar el reproductor de YouTube. Sin él, algunos formatos podrían no estar disponibles.
+NoWinget|O WinGet não foi encontrado. Abrir o Instalador de Aplicativo da Microsoft?|WinGet was not found. Open Microsoft App Installer?|No se encontró WinGet. ¿Abrir el Instalador de aplicación de Microsoft?
+ConfirmInstall|Instalar yt-dlp, FFmpeg com FFprobe e Deno pelo WinGet?\nAo terminar, clique em Verificar novamente.|Install yt-dlp, FFmpeg with FFprobe, and Deno using WinGet?\nWhen finished, click Check again.|¿Instalar yt-dlp, FFmpeg con FFprobe y Deno mediante WinGet?\nAl terminar, pulsa Volver a comprobar.
+ChooseTracks|Escolha as faixas de áudio|Choose audio tracks|Elige las pistas de audio
+TrackHelp|O app exclui as faixas que identifica como automáticas. Marque apenas as dublagens que você reconhece como oficiais. O idioma sozinho não comprova a origem.|The app excludes tracks it identifies as automatic. Select only dubs you recognize as official. Language alone does not establish their origin.|La aplicación excluye las pistas que identifica como automáticas. Elige solo los doblajes que reconozcas como oficiales. El idioma por sí solo no confirma su origen.
+AcceptTracks|Baixar faixas selecionadas|Download selected tracks|Descargar las pistas seleccionadas
+OneTrack|Selecione pelo menos uma faixa.|Select at least one track.|Selecciona al menos una pista.
+Original|Original|Original|Original
+Verify|Confirmar origem|Verify source|Confirmar origen
+Canceling|Cancelando…|Canceling…|Cancelando…
+AudioWord|áudio|audio|audio
+VideoWord|vídeo|video|video
+Processing|Processando {0}…|Processing {0}…|Procesando {0}…
+Downloading|Baixando {0}|Downloading {0}|Descargando {0}
+Left|Faltam {0}|{0} left|Quedan {0}
+Title|Título|Title|Título
+Resolution|Resolução selecionada|Selected resolution|Resolución seleccionada
+MusicM4a|Áudio M4A|M4A audio|Audio M4A
+MusicMp3|Áudio MP3|MP3 audio|Audio MP3
+SeparateFiles|Vídeo e áudio separados|Separate video and audio|Video y audio separados
+VideoMKV|Vídeo MKV|MKV video|Video MKV
+VideoMP4|Vídeo MP4|MP4 video|Video MP4
+Best|Qualidade máxima|Best quality|Máxima calidad
+Fetching|Buscando formatos disponíveis…|Checking available formats…|Buscando formatos disponibles…
+Preparing|Preparando download…|Preparing download…|Preparando descarga…
+Saved|Salvo|Saved|Guardado
+SavedCount|Arquivos salvos: {0}. Veja os detalhes.|Files saved: {0}. See details.|Archivos guardados: {0}. Consulta los detalles.
+SeparateDone|Vídeo e áudio salvos em dois arquivos.|Video and audio saved as two files.|Video y audio guardados en dos archivos.
+Canceled|Download cancelado.|Download canceled.|Descarga cancelada.
+SignIn|O YouTube exige confirmação. Confira o vídeo no site oficial.|YouTube needs confirmation. Check the video on the official site.|YouTube requiere confirmación. Consulta el video en el sitio oficial.
+Unavailable|Formato indisponível. Tente outra qualidade ou atualize o yt-dlp.|Format unavailable. Try a different quality or update yt-dlp.|Formato no disponible. Prueba otra calidad o actualiza yt-dlp.
+NoPermission|Sem permissão para salvar. Escolha outra pasta.|No permission to save here. Choose another folder.|No tienes permiso para guardar aquí. Elige otra carpeta.
+Failed|Não foi possível concluir o download. Consulte os detalhes.|Download failed. See details.|No se pudo completar la descarga. Consulta los detalles.
+ToolFailed|Falha em {0}.|{0} failed.|Error en {0}.
+Separating|Separando as faixas sem recodificar…|Separating tracks without re-encoding…|Separando las pistas sin volver a codificarlas…
+NoAudio|Este vídeo não tem uma faixa de áudio disponível.|This video has no available audio track.|Este video no tiene una pista de audio disponible.
+MissingFile|O yt-dlp não retornou o arquivo final.|yt-dlp did not return a final file.|yt-dlp no devolvió el archivo final.
+NoFile|O arquivo esperado não foi encontrado na pasta temporária.|The expected file is missing from the temporary folder.|No se encontró el archivo esperado en la carpeta temporal.
+EmptyFile|Arquivo vazio. Confira a origem.|Empty file. Check the source.|Archivo vacío. Comprueba el origen.
+Temp|Pasta temporária|Temporary folder|Carpeta temporal
+FetchingLanguages|Consultando idiomas disponíveis…|Checking available languages…|Buscando idiomas disponibles…
+NoLanguages|Nenhuma faixa com idioma identificado passou pelo filtro.|No tracks with a known language passed the filter.|Ninguna pista con idioma identificado pasó el filtro.
+MissingTrack|Faltou uma das faixas escolhidas. Verifique os detalhes.|A selected track is missing. See details.|Falta una de las pistas elegidas. Consulta los detalles.
+Track|Faixa|Track|Pista
+Converting|Convertendo {0} para MP3…|Converting {0} to MP3…|Convirtiendo {0} a MP3…
+Merging|Montando o MKV… Faixas de áudio: {0}|Creating MKV… Audio tracks: {0}|Creando el MKV… Pistas de audio: {0}
+MultiSuffix|idiomas|languages|idiomas
+LongPath|O caminho é muito longo. Escolha uma pasta com um caminho mais curto.|The path is too long. Choose a folder with a shorter path.|La ruta es demasiado larga. Elige una carpeta con una ruta más corta.
+InvalidFolder|Escolha uma pasta válida.|Choose a valid folder.|Elige una carpeta válida.
+About|Sobre|About|Acerca de
+AboutTitle|Sobre:|About:|Acerca de:
+Terms|Termos de uso|Terms of use|Términos de uso
+Bio|Um aplicativo criado por tuli, que esteve cansada por muito tempo de ter problemas pra baixar videos do youtube para usar em seus videos, esse app é gratuito e sempre será|An app created by tuli, who got tired of struggling to download YouTube videos for her own videos. This app is free and always will be.|Una aplicación creada por tuli, que se cansó de tener problemas al descargar videos de YouTube para usarlos en sus propios videos. Esta aplicación es gratuita y siempre lo será.
+Twitter|Twitter:|Twitter:|Twitter:
+Instagram|Instagram:|Instagram:|Instagram:
+Discord|Server do Discord:|Discord server:|Servidor de Discord:
+Signature|Todo conteúdo baixado usando esse aplicativo concorda com os termos de uso e com a regra de Fairuse|All content downloaded using this app complies with the terms of use and the fair use doctrine.|Todo el contenido descargado con esta aplicación cumple con los términos de uso y la doctrina del uso legítimo.
+Note|O app não verifica permissões nem garante fair use. Consulte os termos antes de baixar.|The app cannot verify permissions or guarantee fair use. Check the terms before downloading.|La aplicación no verifica permisos ni garantiza el uso legítimo. Consulta los términos antes de descargar.
+RulesHeading|Regras do serviço|Service rules|Reglas del servicio
+Rules|Para usar o YAYTD, siga os Termos de Serviço do Google e do YouTube e as leis aplicáveis. O YAYTD é um app independente e gratuito. O uso do app não concede autorização para baixar conteúdo.|To use YAYTD, follow the Google and YouTube Terms of Service and all applicable laws. YAYTD is a free, independent app. Using it does not give you permission to download content.|Para usar YAYTD, cumple los Términos del Servicio de Google y YouTube y la legislación aplicable. YAYTD es una aplicación gratuita e independiente. Usarla no te da permiso para descargar contenido.
+DownloadsHeading|Downloads e acesso automatizado|Downloads and automated access|Descargas y acceso automatizado
+DownloadsRule|Baixe apenas o que o YouTube autorizar expressamente ou obtenha permissão prévia por escrito do YouTube e, quando necessário, dos titulares dos direitos. O YouTube também restringe o acesso automatizado. Verifique se o método é permitido e não contorne restrições.|Only download what YouTube expressly allows, or get prior written permission from YouTube and, where required, the rights holders. YouTube also restricts automated access. Check that your method is permitted and do not bypass restrictions.|Descarga solo lo que YouTube autorice expresamente u obtén permiso previo por escrito de YouTube y, cuando corresponda, de los titulares de los derechos. YouTube también restringe el acceso automatizado. Comprueba que el método esté permitido y no eludas las restricciones.
+RightsHeading|Direitos autorais e fair use|Copyright and fair use|Derechos de autor y uso legítimo
+RightsRule|Você é responsável pelo que baixa, edita e compartilha. Respeite as licenças e os direitos de terceiros. O fair use é uma doutrina dos EUA avaliada caso a caso. Outros países têm regras próprias. Baixar um arquivo não torna seu uso automaticamente permitido.|You are responsible for what you download, edit and share. Respect licenses and the rights of others. Fair use is a US doctrine assessed case by case. Other countries have their own rules. Downloading a file does not automatically make its use lawful.|Eres responsable de lo que descargas, editas y compartes. Respeta las licencias y los derechos de terceros. El uso legítimo es una doctrina de EE. UU. que se evalúa caso por caso. Cada país tiene sus propias normas. Descargar un archivo no autoriza automáticamente su uso.
+Sources|Consulte os textos oficiais|Read the official documents|Consulta los textos oficiales
+GoogleTerms|Termos do Google ↗|Google terms ↗|Términos de Google ↗
+YoutubeTerms|Termos do YouTube ↗|YouTube terms ↗|Términos de YouTube ↗
+FairUse|Fair use ↗|Fair use ↗|Uso legítimo ↗
+AutoLanguage|Automático|Automatic|Automático
+IniError|Não foi possível acessar settings.ini. Mova o app para uma pasta com permissão de escrita.|Cannot access settings.ini. Move the app to a writable folder.|No se puede acceder a settings.ini. Mueve la aplicación a una carpeta con permiso de escritura.
