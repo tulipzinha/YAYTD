@@ -165,7 +165,7 @@ internal sealed partial class App {
         Label("ModalTitle").Text=settings?L.S("Settings"):about?"YAYTD":review?L.S("ChooseTracks"):L.S("Log");
         Btn("Copy").Content=L.S("Copy");
         Btn("CheckTools").Content=L.S("Check");
-        Show("Version",about);
+        Show("Version",about); Show("UpdateBar",about);
         Show("SettingsTabs",settings);
         Show("AboutTabs",about);
         Show("SectionScroll",settings||about);

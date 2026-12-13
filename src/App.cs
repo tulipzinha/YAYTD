@@ -17,7 +17,7 @@ using System.Windows.Threading;
 
 [assembly: AssemblyTitle("Yet Another Youtube Downloader")]
 [assembly: AssemblyProduct("YAYTD")]
-[assembly: AssemblyVersion("4.1.0.0")]
+
 
 internal sealed partial class App
 {
@@ -37,6 +37,7 @@ internal sealed partial class App
         var application = new Application();
         try {
             var app = new App(new Preferences(Preferences.Data));
+            app.Win.ContentRendered+=app.FirstRender;
             application.Run(app.Win);
         } catch (Exception e) {
             MessageBox.Show(e.GetBaseException().Message, "YAYTD", MessageBoxButton.OK, MessageBoxImage.Error);
@@ -142,6 +143,7 @@ internal sealed partial class App
         Click("SiteDeno", delegate { Open("https://deno.com/"); });
         Click("Copy", delegate { Clipboard.SetText(log.Text); Btn("Copy").Content = L.S("Copied"); });
         InitLanguage();
+        InitUpdates();
         InitExtras();
         FormatChanged();
         CheckTools();

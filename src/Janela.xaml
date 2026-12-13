@@ -308,8 +308,9 @@
     <Border.Effect><DropShadowEffect Color="#361969" BlurRadius="30" Opacity="0.25" ShadowDepth="8"/></Border.Effect>
     <StackPanel>
      <Grid>
-      <TextBlock Name="Version" Visibility="Collapsed" Text="v4.1" HorizontalAlignment="Left" Margin="82,0,0,0" FontWeight="SemiBold" Foreground="{DynamicResource B6940CC}" VerticalAlignment="Center"/>
-      <TextBlock Name="ModalTitle" FontSize="22" FontWeight="Bold" VerticalAlignment="Center"/>
+      <StackPanel Name="UpdateBar" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,43,0" Visibility="Collapsed"><Button Name="CheckRelease" Height="33" Padding="11,0" Background="{DynamicResource BF0ECFC}" Content="{DynamicResource T.CheckRelease}"/><Button Name="ReleasesLink" Height="33" Content="GitHub ↗" ToolTip="https://github.com/tulipzinha/YAYTD/releases"/></StackPanel>
+      <TextBlock Name="Version" Visibility="Collapsed" Text="" HorizontalAlignment="Left" Margin="82,0,0,0" FontWeight="SemiBold" Foreground="{DynamicResource B6940CC}" VerticalAlignment="Center"/>
+      <TextBlock Name="ModalTitle" IsHitTestVisible="False" FontSize="22" FontWeight="Bold" VerticalAlignment="Center"/>
       <Button Name="Back" HorizontalAlignment="Right" Height="34" Width="34" ToolTip="{DynamicResource T.Close}" Background="{DynamicResource BF0ECFC}" AutomationProperties.Name="{DynamicResource T.Close}">
        <Path Style="{StaticResource Icon}" Data="M0,0 L11,11 M0,11 L11,0"/>
       </Button>

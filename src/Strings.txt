@@ -152,3 +152,8 @@ YoutubeTerms|Termos do YouTube ↗|YouTube terms ↗|Términos de YouTube ↗
 FairUse|Fair use ↗|Fair use ↗|Uso legítimo ↗
 AutoLanguage|Automático|Automatic|Automático
 IniError|Não foi possível acessar settings.ini. Mova o app para uma pasta com permissão de escrita.|Cannot access settings.ini. Move the app to a writable folder.|No se puede acceder a settings.ini. Mueve la aplicación a una carpeta con permiso de escritura.
+CheckRelease|Verificar atualizações|Check for updates|Buscar actualizaciones
+UpdateFail|Não foi possível consultar o GitHub.|Could not reach GitHub.|No se pudo consultar GitHub.
+CurrentVersion|Você já está na versão mais recente ({0}).|You are running the latest version ({0}).|Ya tienes la versión más reciente ({0}).
+NewRelease|Nova versão do YAYTD disponível: {0}. Você usa a versão {1}.|YAYTD {0} is available. You are using version {1}.|YAYTD {0} está disponible. Estás usando la versión {1}.
+OpenReleases|Abrir a página de versões no GitHub?|Open the releases page on GitHub?|¿Abrir la página de versiones en GitHub?
