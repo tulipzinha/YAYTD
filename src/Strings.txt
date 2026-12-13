@@ -157,3 +157,6 @@ UpdateFail|Não foi possível consultar o GitHub.|Could not reach GitHub.|No se 
 CurrentVersion|Você já está na versão mais recente ({0}).|You are running the latest version ({0}).|Ya tienes la versión más reciente ({0}).
 NewRelease|Nova versão do YAYTD disponível: {0}. Você usa a versão {1}.|YAYTD {0} is available. You are using version {1}.|YAYTD {0} está disponible. Estás usando la versión {1}.
 OpenReleases|Abrir a página de versões no GitHub?|Open the releases page on GitHub?|¿Abrir la página de versiones en GitHub?
+SetupFirst|Antes de baixar, instale o yt-dlp, o FFmpeg e o FFprobe. Depois, clique em “Verificar novamente” para liberar os downloads.|Before downloading, install yt-dlp, FFmpeg and FFprobe. Then select “Check again” to enable downloads.|Antes de descargar, instala yt-dlp, FFmpeg y FFprobe. Después, pulsa «Volver a comprobar» para habilitar las descargas.
+StillMissing|Ainda falta instalar: {0}.|Still missing: {0}.|Falta instalar: {0}.
+Continue|Ir para o downloader|Go to downloader|Ir a las descargas

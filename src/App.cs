@@ -135,7 +135,13 @@ internal sealed partial class App
         Click("ToolsButton", delegate { ShowPage("settings"); });
         Click("Details", delegate { ShowPage("log"); });
         Click("Back", HideOverlay);
-        Click("CheckTools", delegate { CheckTools(); Ready(); Btn("CheckTools").Content=L.S("CheckDone"); });
+        
+        Click("CheckTools", delegate {
+            CheckTools(); Ready();
+            if(tools.Ready){ HideOverlay(); url.Focus(); return; }
+            string missing=String.Join(", ",new[]{tools.Yt==null?"yt-dlp":null,tools.FF==null?"FFmpeg":null,tools.Probe==null?"FFprobe":null}.Where(s=>s!=null));
+            MessageBox.Show(Win,L.S("StillMissing",missing),"YAYTD",MessageBoxButton.OK,MessageBoxImage.Information);
+        });
         Click("Install", Install);
         Click("SiteYt", delegate { Open("https://github.com/yt-dlp/yt-dlp/releases/latest"); });
         Click("SiteFF", delegate { Open("https://www.gyan.dev/ffmpeg/builds/"); });
@@ -153,6 +159,10 @@ internal sealed partial class App
         folder = preferred;
         RefreshFolder();
         initialized=true;
+        Win.Loaded+=delegate { if(!tools.Ready) ShowPage("settings"); };
+        Win.Activated+=delegate {
+            if(job==null && !tools.Ready){ CheckTools(); if(tools.Ready)Ready(); }
+        };
         if(prefs.StorageError)Error(L.S("IniError"));
         Append(L.S("Destination")+": " + folder);
     }
@@ -203,6 +213,9 @@ internal sealed partial class App
     }
     void CheckTools() {
         tools = new Tools();
+        Show("Intro",!tools.Ready);
+        Btn("Download").IsEnabled=Btn("Maximum").IsEnabled=tools.Ready;
+        Btn("CheckTools").Content=L.S(tools.Ready?"Continue":"Check");
         SetTool("Yt",tools.Yt);
         SetTool("FF",tools.FF);
         SetTool("Probe",tools.Probe);

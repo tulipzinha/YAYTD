@@ -1,0 +1,8 @@
+*.exe
+*.tmp
+*.pdb
+settings.ini
+dist/
+tools/
+.vs/
+.yaytd-*/

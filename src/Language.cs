@@ -123,7 +123,7 @@ internal sealed partial class App {
                 Ready();
                 if(page=="settings")Label("ModalTitle").Text=L.S("Settings");
                 if(job==null && !hasHistory){log.Clear(); Append(L.S("Destination")+": "+folder);}
-                Btn("CheckTools").Content=L.S("Check");
+                
                 try{prefs.WriteSetting("Language",id);}catch(Exception ex){Error(ex.Message);}
             };
         }
@@ -164,7 +164,7 @@ internal sealed partial class App {
         if(settings)CheckTools();
         Label("ModalTitle").Text=settings?L.S("Settings"):about?"YAYTD":review?L.S("ChooseTracks"):L.S("Log");
         Btn("Copy").Content=L.S("Copy");
-        Btn("CheckTools").Content=L.S("Check");
+        
         Show("Version",about); Show("UpdateBar",about);
         Show("SettingsTabs",settings);
         Show("AboutTabs",about);

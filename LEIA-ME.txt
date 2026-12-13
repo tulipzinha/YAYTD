@@ -5,7 +5,7 @@ Português  /  English  /  Español
 PORTUGUÊS
 
 1. Abra o executável Portable ou use o Setup para instalar no seu perfil do Windows. O app é gratuito. As ferramentas de download são externas e não estão incluídas no ZIP.
-2. Em Ferramentas, confira o status de cada componente. Use Instalar com WinGet e depois Verificar novamente. Para instalação manual, use os links nos nomes das ferramentas e coloque yt-dlp.exe, ffmpeg.exe, ffprobe.exe e deno.exe na pasta tools ao lado do app. O YAYTD também procura no PATH.
+2. Se faltar uma ferramenta obrigatória, o YAYTD abre Ferramentas e desativa os downloads. Confira o status de cada componente. Use Instalar com WinGet e depois Verificar novamente. Para instalação manual, use os links nos nomes das ferramentas e coloque yt-dlp.exe, ffmpeg.exe, ffprobe.exe e deno.exe na pasta tools ao lado do app. O YAYTD também procura no PATH.
 3. Clique no globo ou em Ferramentas → Preferências para escolher idioma, tema, animações e pasta padrão. As animações seguem o Windows por padrão. Para usá-las mesmo se o Windows tiver reduzido os efeitos, selecione Ativadas.
 4. Confira Sobre → Termos de uso. Use o app apenas se as permissões necessárias incluírem o método de acesso, o download e a utilização do conteúdo. A aba Sobre reúne a mensagem de tuli e os links para suas redes.
 5. Cole um link de vídeo, Shorts ou YouTube Music. O app processa um vídeo por vez e não importa sessões do navegador.
@@ -25,7 +25,7 @@ Se ocorrer um erro, abra Ver detalhes. Mensagens técnicas de terceiros podem ap
 ENGLISH
 
 1. Run Portable directly or use Setup to install YAYTD for your Windows account. The app is free. Third-party tools are not included.
-2. Open Tools, choose Install with WinGet, then Check again. For manual setup, use the links on the tool names. Put yt-dlp.exe, ffmpeg.exe, ffprobe.exe and deno.exe in a tools folder next to the app or on your PATH.
+2. If a required tool is missing, Tools opens automatically and downloads are disabled. Choose Install with WinGet, then Check again. For manual setup, use the links on the tool names. Put yt-dlp.exe, ffmpeg.exe, ffprobe.exe and deno.exe in a tools folder next to the app or on your PATH.
 3. Click the globe and choose English. Tools → Preferences also lets you change the theme, animations and default folder. By default, animations follow Windows.
 4. Read About → Terms of use. Use the app only with the permissions required for your access method, download and intended use.
 5. Paste a YouTube video, Shorts or YouTube Music link. Choose video, audio or separate files. Get best quality downloads at the highest available resolution. MP3 supports 96 to 320 kbps. Higher output bitrates cannot improve the source.
@@ -36,7 +36,7 @@ Downloads start in Documents\YAYTD. Change selects a folder for this session. Se
 ESPAÑOL
 
 1. Abre Portable o usa Setup para instalar YAYTD en tu perfil de Windows. La aplicación es gratuita. No se incluyen las herramientas externas.
-2. Abre Herramientas, pulsa Instalar con WinGet y luego Volver a comprobar. Para la instalación manual, pulsa los nombres de las herramientas y coloca yt-dlp.exe, ffmpeg.exe, ffprobe.exe y deno.exe en una carpeta tools junto a la aplicación o en el PATH.
+2. Si falta una herramienta obligatoria, se abre Herramientas y las descargas quedan desactivadas. Pulsa Instalar con WinGet y luego Volver a comprobar. Para la instalación manual, pulsa los nombres de las herramientas y coloca yt-dlp.exe, ffmpeg.exe, ffprobe.exe y deno.exe en una carpeta tools junto a la aplicación o en el PATH.
 3. Pulsa el globo y elige Español. En Herramientas → Preferencias también puedes cambiar el tema, las animaciones y la carpeta predeterminada. Las animaciones siguen la configuración de Windows de forma predeterminada.
 4. Lee Acerca de → Términos de uso. Utiliza la aplicación solo si cuentas con los permisos necesarios para el método de acceso, la descarga y el uso previsto.
 5. Pega un enlace de un video de YouTube, Shorts o YouTube Music. Elige video, audio o archivos separados. Máxima calidad selecciona la resolución más alta disponible. MP3 admite de 96 a 320 kbps. Aumentar la tasa de salida no mejora la calidad del original.

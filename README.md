@@ -16,6 +16,8 @@ YAYTD is a free Windows app by [tuli](https://github.com/tulipzinha) for downloa
 
 Both editions have the same features. To transfer your preferences, close YAYTD and copy `settings.ini` from the folder containing the old executable to the folder containing the new one.
 
+If yt-dlp, FFmpeg or FFprobe is missing, YAYTD opens **Tools** and disables downloads. Select **Install with WinGet**, then **Check again**. Deno is recommended.
+
 ### Updates
 
 YAYTD checks the public GitHub API at startup. You can also select **About → Check for updates**. If a published release or pre-release has a higher version number, YAYTD offers to open GitHub. To update, close the app and run the new installer or replace the portable executable.
@@ -45,6 +47,8 @@ O YAYTD é um aplicativo gratuito para Windows criado por [tuli](https://github.
 
 As duas versões têm os mesmos recursos. Para transferir suas preferências, feche o YAYTD e copie o arquivo `settings.ini` da pasta do executável antigo para a pasta do novo.
 
+Se faltar yt-dlp, FFmpeg ou FFprobe, o app abre Ferramentas e desativa os downloads. Clique em **Instalar com WinGet** e depois em **Verificar novamente**. Deno é recomendado.
+
 ### Atualizações
 
 Ao iniciar, o YAYTD consulta a API pública do GitHub. Você também pode acessar **Sobre → Verificar atualizações**. Se houver uma versão publicada com número maior, inclusive uma prévia, o app oferece abrir o GitHub. Para atualizar, feche o app e execute o novo instalador ou substitua o executável portátil.
@@ -73,6 +77,8 @@ YAYTD es una aplicación gratuita para Windows creada por [tuli](https://github.
 3. Pega un enlace de YouTube, elige el formato y selecciona la carpeta de descarga. Usa el botón del globo para cambiar entre inglés, portugués y español.
 
 Las dos versiones ofrecen las mismas funciones. Para transferir tus preferencias, cierra YAYTD y copia el archivo `settings.ini` de la carpeta del ejecutable anterior a la del nuevo.
+
+Si falta yt-dlp, FFmpeg o FFprobe, YAYTD abre **Herramientas** y desactiva las descargas. Pulsa **Instalar con WinGet** y luego **Volver a comprobar**. Se recomienda Deno.
 
 ### Actualizaciones
 

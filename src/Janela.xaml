@@ -326,6 +326,14 @@
      <ScrollViewer Name="SectionScroll" Margin="-3,14,-3,0" Padding="3,1,3,2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" MaxHeight="548">
       <StackPanel>
        <StackPanel Name="ToolList" Visibility="Collapsed">
+        <Border Name="Intro" Padding="13,9" Margin="0,0,0,10" CornerRadius="11" Background="{DynamicResource BF0E9FF}">
+         <TextBlock Text="{DynamicResource T.SetupFirst}" FontWeight="SemiBold" TextWrapping="Wrap" LineHeight="20" Foreground="{DynamicResource B6036C3}"/>
+        </Border>
+        <Grid Height="44" Margin="0,0,0,13">
+         <Grid.ColumnDefinitions><ColumnDefinition Width="1.18*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+         <Button Name="Install" Margin="0,0,5,0" Foreground="White" Background="{StaticResource Violet}" Content="{DynamicResource T.Install}"/>
+         <Button Name="CheckTools" Grid.Column="1" Margin="5,0,0,0" Background="{DynamicResource BF0ECFC}" Content="{DynamicResource T.Check}"/>
+        </Grid>
 
         <Border Background="{DynamicResource BF5F2FB}" CornerRadius="14" Padding="14,9,14,12" Margin="0,0,0,9">
          <Grid>
@@ -384,11 +392,7 @@
          </Grid>
         </Border>
         <TextBlock Text="{DynamicResource T.InstallHelp}" TextWrapping="Wrap" LineHeight="18" FontSize="13" Foreground="{DynamicResource B5A506E}" Margin="2,4,4,15"/>
-        <Grid Height="44">
-         <Grid.ColumnDefinitions><ColumnDefinition Width="1.18*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
-         <Button Name="Install" Margin="0,0,5,0" Foreground="White" Background="{StaticResource Violet}" Content="{DynamicResource T.Install}"/>
-         <Button Name="CheckTools" Grid.Column="1" Margin="5,0,0,0" Background="{DynamicResource BF0ECFC}" Content="{DynamicResource T.Check}"/>
-        </Grid>
+
        </StackPanel>
        <StackPanel Name="PreferencesPanel" Visibility="Collapsed">
         <TextBlock Text="{DynamicResource T.Language}" Style="{StaticResource Heading}" Margin="0,2,0,10"/>
