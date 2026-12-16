@@ -3,7 +3,7 @@
 AppId={{63AD9134-3DC7-45B0-A8EA-25BF9085F193}
 AppName=YAYTD
 AppVersion={#AppVersion}
-AppVerName=YAYTD {#AppVersion} beta
+AppVerName=YAYTD {#AppVersion}
 AppPublisher=tuli
 AppPublisherURL=https://github.com/tulipzinha/YAYTD
 AppUpdatesURL=https://github.com/tulipzinha/YAYTD/releases
@@ -14,7 +14,8 @@ DisableProgramGroupPage=yes
 UninstallDisplayIcon={app}\YAYTD.exe
 SetupIconFile=src\YAYTD.ico
 VersionInfoVersion={#GetVersionNumbersString("src\YAYTD.exe")}
-VersionInfoProductVersion={#AppVersion}
+VersionInfoProductVersion={#GetVersionNumbersString("src\YAYTD.exe")}
+VersionInfoProductTextVersion={#AppVersion}
 VersionInfoDescription=YAYTD Setup
 WizardStyle=modern
 OutputDir=dist
@@ -42,3 +43,4 @@ begin
   Result := IsDotNetInstalled(net48, 0);
   if not Result then MsgBox('YAYTD requires Microsoft .NET Framework 4.8.', mbError, MB_OK);
 end;
+

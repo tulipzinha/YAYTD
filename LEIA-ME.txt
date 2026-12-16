@@ -1,4 +1,4 @@
-YAYTD 0.1 beta — Yet Another Youtube Downloader
+YAYTD 0.2b — Yet Another Youtube Downloader
 tuli  •  Windows 10 ou 11  •  .NET Framework 4.8
 Português  /  English  /  Español
 
@@ -51,3 +51,4 @@ src\Compilar.cmd  →  src\YAYTD.exe
 Google   https://policies.google.com/terms
 YouTube  https://www.youtube.com/static?template=terms
 Fair use https://support.google.com/youtube/answer/9783148
+

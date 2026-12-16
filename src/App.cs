@@ -125,7 +125,7 @@ internal sealed partial class App
         foreach (string name in new [] { "Video", "Audio", "Separate" })
             Find<RadioButton>(name).Checked += delegate { FormatChanged(); };
         Click("Choose", delegate { Choose(false); });
-        Click("OpenFolder", delegate { Directory.CreateDirectory(folder); Open(folder); });
+        Click("OpenFolder", delegate { Directory.CreateDirectory(Destination); Open(Destination); });
         Click("MakeDefault", delegate { UseDefault(folder); });
         Click("SetDefault", delegate { Choose(true); });
         Click("Reset", delegate { UseDefault(Preferences.DefaultFolder); });
@@ -158,7 +158,7 @@ internal sealed partial class App
         catch (Exception e) { preferred = Preferences.DefaultFolder; Error(L.S("ReadError")+" " + e.Message); }
         folder = preferred;
         RefreshFolder();
-        initialized=true;
+        initialized=true; InitModules();
         Win.Loaded+=delegate { if(!tools.Ready) ShowPage("settings"); };
         Win.Activated+=delegate {
             if(job==null && !tools.Ready){ CheckTools(); if(tools.Ready)Ready(); }
@@ -173,11 +173,11 @@ internal sealed partial class App
         Show("MusicQuality", audio); Show("VideoQuality", !audio); Show("Maximum", !audio);
         Show("Containers", !separate); RefreshExtras(); Show("SplitHint", separate);
         if(initialized)Enter(audio?"MusicQuality":"VideoQuality",4);
-        Label("DownloadText").Text = audio ? L.S("GetAudio") : separate ? L.S("GetBoth") : L.S("GetVideo");
+        Label("DownloadText").Text = audio ? L.S("GetAudio") : separate ? L.S("GetBoth") : L.S("GetVideo"); ActionText();
     }
     void RefreshFolder() {
         bool same = String.Equals(folder, preferred, StringComparison.OrdinalIgnoreCase);
-        Label("PathText").Text = folder; Label("PathText").ToolTip = folder;
+        Label("PathText").Text = Destination; Label("PathText").ToolTip = Destination;
         Label("DefaultPath").Text = preferred;
         Show("IsDefault", same); Show("MakeDefault", !same);
         Btn("Reset").IsEnabled = !String.Equals(preferred, Preferences.DefaultFolder, StringComparison.OrdinalIgnoreCase);
@@ -214,7 +214,7 @@ internal sealed partial class App
     void CheckTools() {
         tools = new Tools();
         Show("Intro",!tools.Ready);
-        Btn("Download").IsEnabled=Btn("Maximum").IsEnabled=tools.Ready;
+        Btn("Download").IsEnabled=Btn("Maximum").IsEnabled=CanRun;
         Btn("CheckTools").Content=L.S(tools.Ready?"Continue":"Check");
         SetTool("Yt",tools.Yt);
         SetTool("FF",tools.FF);
@@ -222,7 +222,7 @@ internal sealed partial class App
         SetTool("Deno",tools.Deno,false);
     }
     void Ready() {
-        if (tools.Ready) Status(L.S("Ready"));
+        if (CanRun) Status(L.S(Compression?"CompressHelp":"Ready"));
         else Status(L.S("NeedTools"), "#E38B3F");
     }
     void Install() {
@@ -242,17 +242,17 @@ internal sealed partial class App
 
     internal Request Read(bool maximum) {
         return new Request {
-            Url = url.Text, Folder = folder, Multi = Multi, Rate = Rate, Review = Review,
+            Url = url.Text, Folder = Destination, Local=Compression?localFile:null, Multi = Multi, Rate = Rate, Review = Review,
             Mode = Checked("Video") ? Mode.Video : Checked("Audio") ? Mode.Audio : Mode.Separate,
             Mkv = Multi || Checked("Mkv"), M4a = Checked("M4a"),
-            Resolution = maximum ? 0 : Checked("R720") ? 720 : Checked("R1080") ? 1080 : Checked("R1440") ? 1440 : 2160
+            Resolution = maximum ? 0 : OnTwitch ? (Checked("T360")?360:Checked("T480")?480:Checked("T720")?720:1080) : Checked("R720") ? 720 : Checked("R1080") ? 1080 : Checked("R1440") ? 1440 : 2160
         };
     }
     void IsBusy(bool active) {
         Find<StackPanel>("Options").IsEnabled = !active;
         Btn("ToolsButton").IsEnabled = !active;
         Btn("LocaleButton").IsEnabled = !active;
-        Btn("Cancel").IsEnabled = true;
+        Show("Finish",false); Btn("Cancel").IsEnabled = true;
         Show("Actions", !active); Show("BusyPanel", active);
         SetProgress(0);
         Enter(active?"BusyPanel":"Actions",4);
@@ -267,7 +267,10 @@ internal sealed partial class App
         Task.Run(delegate { active.Cancel(); });
     }
     void Report(string line) {
-        if (line.StartsWith("YPROG|")) {
+        if(line.StartsWith("YMETER|"))SetProgress(5.26*int.Parse(line.Substring(7)));
+        else if(line.StartsWith("YLIVE|")){Show("Finish",true);Label("Activity").Text=L.S("Recording")+"  "+line.Substring(6);}
+        else if(line=="YENDLIVE"){Show("Finish",false);Label("Activity").Text=L.S("Preparing");}
+        else if (line.StartsWith("YPROG|")) {
             string[] parts = line.Split('|');
             if (parts.Length < 5) return;
             double value;
@@ -295,12 +298,12 @@ internal sealed partial class App
     async void Start(bool maximum) {
         if (job != null || page!=null) return;
         Request req = Read(maximum);
-        if (Request.Normalize(req.Url) == null) { Status(L.S("InvalidLink"), "#D55864"); url.Focus(); return; }
+        try{Validate(req);}catch(InvalidDataException e){Status(e.Message,"#D55864");return;}
         CheckTools();
-        if (!tools.Ready) { Ready(); ShowPage("settings"); return; }
+        if (!CanRun) { Ready(); ShowPage("settings"); return; }
         log.Clear(); actualSize = ""; cancelRequested=false; hasHistory=true;
         Append(L.S("Destination")+": " + req.Folder);
-        Append(req.Mode == Mode.Audio ? (req.M4a ? L.S("MusicM4a") : L.S("MusicMp3")+", " + Rate + " kbps") :
+        if(Compression)Append(L.S("CompressNow")+" · "+req.Limit/1000000.0+" MB");else Append(req.Mode == Mode.Audio ? (req.M4a ? L.S("MusicM4a") : L.S("MusicMp3")+", " + Rate + " kbps") :
             (req.Mode == Mode.Separate ? L.S("SeparateFiles") : req.Mkv ? L.S("VideoMKV") : L.S("VideoMP4")) +
             (maximum ? " · "+L.S("Best") : " · " + req.Resolution + "p"));
         IsBusy(true);
@@ -314,13 +317,13 @@ internal sealed partial class App
         try {
             string[] result = await Task.Run(delegate { return active.Save(req); });
             foreach (string path in result) Append(L.S("Saved")+": " + path);
-            Status((actualSize == "" ? "" : actualSize + "   ·   ") +
+            Status((req.Limit>0?(new FileInfo(result[0]).Length/1000000.0).ToString("0.###")+" MB   ·   ":"")+(actualSize == "" ? "" : actualSize + "   ·   ") +
                 (result.Length>1 && req.Multi ? L.S("SavedCount",result.Length) : result.Length == 2 ? L.S("SeparateDone") : L.S("Saved")+": " + Path.GetFileName(result[0])));
         } catch (OperationCanceledException) { Status(L.S("Canceled"), "#D88642"); Append(L.S("Canceled")); }
         catch (Exception e) {
             Append(e.Message);
             string msg = e.Message.ToLowerInvariant();
-            Status(msg.Contains("sign in") || msg.Contains("age-restricted") ? L.S("SignIn") :
+            Status(req.Kind=="Lives" && e is InvalidOperationException ? L.S("Offline") : msg.Contains("sign in") || msg.Contains("age-restricted") ? L.S("SignIn") :
                 msg.Contains("format is not available") ? L.S("Unavailable") :
                 e is InvalidDataException ? e.Message : e is PathTooLongException ? L.S("LongPath") : e is UnauthorizedAccessException ? L.S("NoPermission") :
                 L.S("Failed"), "#D55864");

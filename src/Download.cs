@@ -120,7 +120,7 @@ internal sealed class Tools
     }
 }
 
-internal sealed class Request
+internal sealed partial class Request
 {
     public Mode Mode;
     public int Resolution;
@@ -135,6 +135,7 @@ internal sealed class Request
         Uri u;
         if (!Uri.TryCreate(raw, UriKind.Absolute, out u) || (u.Scheme != "https" && u.Scheme != "http") ||
             u.UserInfo.Length > 0) return null;
+        if(u.Host=="twitch.tv"||u.Host.EndsWith(".twitch.tv",StringComparison.Ordinal))return Twitch(u);
         string id = "";
         if (u.Host == "youtu.be" || u.Host=="www.youtu.be") id = u.AbsolutePath.Trim('/');
         else if (u.Host == "youtube.com" || u.Host == "www.youtube.com" ||
@@ -155,6 +156,7 @@ internal sealed class Request
             "--print \"after_move:YFILE|%(filepath)s\" " +
             "-o \"media.%(ext)s\" --ffmpeg-location \"" + tools.FF + "\" ";
         if (tools.Deno != null) opt += "--js-runtimes \"deno:" + tools.Deno + "\" ";
+        opt+=Section;
         if (Mode == Mode.Audio)
             return opt + (M4a ? "-f ba/b -S \"aext:m4a\" -x --audio-format m4a" :
                 "-f ba/b -x --audio-format mp3 --audio-quality " + Rate + "K");
@@ -195,13 +197,13 @@ internal sealed partial class Transfer
 
     void Check() { if (cancelled) throw new OperationCanceledException(); }
 
-    void Run(string exe, string args, Action<string> read)
+    void Run(string exe, string args, Action<string> read,bool recording=false)
     {
         string error = "";
         Exception outputError=null;
         using (var p = new Process()) {
             var info = new ProcessStartInfo(exe, args) {
-                WorkingDirectory = stage, UseShellExecute = false, CreateNoWindow = true,
+                RedirectStandardInput=recording, WorkingDirectory = stage, UseShellExecute = false, CreateNoWindow = true,
                 RedirectStandardError = true, RedirectStandardOutput = true,
                 StandardOutputEncoding = Encoding.UTF8, StandardErrorEncoding = Encoding.UTF8
             };
@@ -215,6 +217,7 @@ internal sealed partial class Transfer
             };
             p.ErrorDataReceived += delegate(object s, DataReceivedEventArgs e) {
                 if (String.IsNullOrWhiteSpace(e.Data)) return;
+                if(recording){error=L.S("Offline");return;}
                 if (e.Data.StartsWith("ERROR") || error.Length == 0) error = e.Data;
                 report(e.Data);
             };
@@ -293,6 +296,7 @@ internal sealed partial class Transfer
 
     public string[] Save(Request req)
     {
+        if(req.Local!=null&&req.Limit>0)return Execute(req,"");
         string url = Request.Normalize(req.Url);
         if (url == null) throw new ArgumentException(L.S("Invalid"));
         return Execute(req, "-- " + url);
@@ -300,15 +304,17 @@ internal sealed partial class Transfer
 
     internal string[] Execute(Request req, string source)
     {
-        if (!tools.Ready) throw new InvalidOperationException(L.S("NeedTools"));
+        if (!tools.Ready && (req.Local==null||tools.FF==null||tools.Probe==null)) throw new InvalidOperationException(L.S("NeedTools"));
         Check();
         string folder = Path.GetFullPath(req.Folder);
         stage = Path.Combine(folder, ".yaytd-" + Guid.NewGuid().ToString("N").Substring(0, 12));
         Directory.CreateDirectory(stage);
         try {
+            if(req.Local!=null)return Compress(req,req.Local,Path.GetFileNameWithoutExtension(req.Local),folder);
             if(req.Multi)return MultiSave(req,source,folder);
             string title = "YAYTD", file = "";
-            Run(tools.Yt, req.Options(tools) + " " + source, delegate(string line) {
+            if(req.Kind=="Lives"){title=Request.Normalize(req.Url).Split('/').Last()+" "+DateTime.Now.ToString("yyyy-MM-dd HH-mm-ss");file=Record(req,source);}
+            else Run(tools.Yt, req.Options(tools) + " " + source, delegate(string line) {
                 if (line.StartsWith("YNAME|")) title = SafeTitle(line.Substring(6));
                 if (line.StartsWith("YFILE|")) file = line.Substring(6);
                 report(line);
@@ -318,6 +324,7 @@ internal sealed partial class Transfer
             string media = Path.GetFullPath(Path.Combine(stage, file));
             if (!String.Equals(Path.GetDirectoryName(media), stage, StringComparison.OrdinalIgnoreCase) || !File.Exists(media))
                 throw new InvalidDataException(L.S("NoFile"));
+            if(req.Limit>0)return Compress(req,media,title,folder);
             bool split = req.Mode == Mode.Separate;
             string[] files = split ? Separate(media) : new [] { media };
             string[] endings=files.Select((f,i)=>(split?" - "+L.S(i==0?"VideoWord":"AudioWord"):"")+Path.GetExtension(f)).ToArray();

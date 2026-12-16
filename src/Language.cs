@@ -118,7 +118,7 @@ internal sealed partial class App {
                 if(!initialized)return;
                 L.Apply(Win,id);
                 Label("LangCode").Text=L.Code.ToUpperInvariant();
-                FormatChanged();
+                UpdateModule();
                 CheckTools();
                 Ready();
                 if(page=="settings")Label("ModalTitle").Text=L.S("Settings");

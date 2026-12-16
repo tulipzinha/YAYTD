@@ -20,7 +20,7 @@ ChangeDefault|Alterar pasta padrão|Change default folder|Cambiar carpeta predet
 ResetDefault|Restaurar Documentos\YAYTD|Restore Documents\YAYTD|Restaurar Documentos\YAYTD
 FolderDesc|A pasta padrão será usada quando você abrir o app. Você pode escolher outra para a sessão atual.|The default folder is used when you open the app. You can choose a different folder for the current session.|La carpeta predeterminada se usa al abrir la aplicación. Puedes elegir otra para la sesión actual.
 YouTubeLink|Link do YouTube|YouTube link|Enlace de YouTube
-OpenOnline|Abrir no YouTube|Open on YouTube|Abrir en YouTube
+OpenOnline|Abrir no site|Open in browser|Abrir en el navegador
 LinkHint|Cole aqui o link do vídeo ou da música|Paste a video or music link here|Pega aquí el enlace del video o de la canción
 ClearLink|Limpar link|Clear link|Borrar enlace
 Paste|Colar|Paste|Pegar
@@ -59,11 +59,11 @@ Details|Ver detalhes  ›|View details  ›|Ver detalles  ›
 Log|Detalhes do download|Download details|Detalles de la descarga
 Copy|Copiar detalhes|Copy details|Copiar detalles
 Copied|Copiado|Copied|Copiado
-ConfirmClose|Cancelar o download e fechar o YAYTD?|Cancel the download and close YAYTD?|¿Cancelar la descarga y cerrar YAYTD?
-InProgress|Download em andamento|Download in progress|Descarga en curso
+ConfirmClose|Cancelar a tarefa e fechar? O resultado será descartado.|Cancel the task and exit? Output will be discarded.|¿Cancelar la tarea y salir? Se descartará el resultado.
+InProgress|Tarefa em andamento|Task in progress|Tarea en curso
 Empty|A área de transferência está vazia.|The clipboard is empty.|El portapapeles está vacío.
-Invalid|Confira o link do YouTube.|Check the YouTube link.|Comprueba el enlace de YouTube.
-InvalidLink|Cole um link válido de vídeo do YouTube.|Paste a valid YouTube video link.|Pega un enlace válido de un video de YouTube.
+Invalid|Confira o link e a plataforma escolhida.|Check the link and selected platform.|Revisa el enlace y la plataforma elegida.
+InvalidLink|Confira o link e a plataforma escolhida.|Check the link and selected platform.|Revisa el enlace y la plataforma elegida.
 ReadError|Não foi possível ler a pasta salva.|Could not read the saved folder.|No se pudo leer la carpeta guardada.
 Destination|Destino|Destination|Destino
 PickDefault|Escolha a pasta padrão do YAYTD|Choose the default folder for YAYTD|Elige la carpeta predeterminada de YAYTD
@@ -110,11 +110,11 @@ Preparing|Preparando download…|Preparing download…|Preparando descarga…
 Saved|Salvo|Saved|Guardado
 SavedCount|Arquivos salvos: {0}. Veja os detalhes.|Files saved: {0}. See details.|Archivos guardados: {0}. Consulta los detalles.
 SeparateDone|Vídeo e áudio salvos em dois arquivos.|Video and audio saved as two files.|Video y audio guardados en dos archivos.
-Canceled|Download cancelado.|Download canceled.|Descarga cancelada.
-SignIn|O YouTube exige confirmação. Confira o vídeo no site oficial.|YouTube needs confirmation. Check the video on the official site.|YouTube requiere confirmación. Consulta el video en el sitio oficial.
+Canceled|Operação cancelada.|Operation canceled.|Operación cancelada.
+SignIn|A plataforma exige confirmação. Verifique o acesso no site.|Confirmation required. Check access on the website.|Se necesita confirmación. Verifica el acceso en el sitio.
 Unavailable|Formato indisponível. Tente outra qualidade ou atualize o yt-dlp.|Format unavailable. Try a different quality or update yt-dlp.|Formato no disponible. Prueba otra calidad o actualiza yt-dlp.
 NoPermission|Sem permissão para salvar. Escolha outra pasta.|No permission to save here. Choose another folder.|No tienes permiso para guardar aquí. Elige otra carpeta.
-Failed|Não foi possível concluir o download. Consulte os detalhes.|Download failed. See details.|No se pudo completar la descarga. Consulta los detalles.
+Failed|Falha na operação. Veja os detalhes.|Operation failed. See details.|Error en la operación. Consulta los detalles.
 ToolFailed|Falha em {0}.|{0} failed.|Error en {0}.
 Separating|Separando as faixas sem recodificar…|Separating tracks without re-encoding…|Separando las pistas sin volver a codificarlas…
 NoAudio|Este vídeo não tem uma faixa de áudio disponível.|This video has no available audio track.|Este video no tiene una pista de audio disponible.
@@ -160,3 +160,31 @@ OpenReleases|Abrir a página de versões no GitHub?|Open the releases page on Gi
 SetupFirst|Antes de baixar, instale o yt-dlp, o FFmpeg e o FFprobe. Depois, clique em “Verificar novamente” para liberar os downloads.|Before downloading, install yt-dlp, FFmpeg and FFprobe. Then select “Check again” to enable downloads.|Antes de descargar, instala yt-dlp, FFmpeg y FFprobe. Después, pulsa «Volver a comprobar» para habilitar las descargas.
 StillMissing|Ainda falta instalar: {0}.|Still missing: {0}.|Falta instalar: {0}.
 Continue|Ir para o downloader|Go to downloader|Ir a las descargas
+
+AutoMode|Automático|Automatic|Automático
+CompressNow|Comprimir|Compress|Comprimir
+CompressHelp|Escolha um vídeo e o limite em MB.|Choose a video and a size limit in MB.|Elige un video y un límite en MB.
+DropVideo|Arraste um vídeo para a janela|Drop a video onto this window|Arrastra un video a la ventana
+DropHint|Ou cole um link do YouTube ou da Twitch acima.|Or paste a YouTube or Twitch link above.|O pega un enlace de YouTube o Twitch arriba.
+Browse|Escolher arquivo|Choose file|Elegir archivo
+RemoveLocal|Remover seleção|Clear selection|Quitar selección
+ReplaceFile|Cole um link para substituir o arquivo|Paste a link to replace the file|Pega un enlace para sustituir el archivo
+SizeLimit|Tamanho máximo|Maximum file size|Tamaño máximo
+SizeHelp|Use o limite do Discord, X ou outro serviço. Quanto menor o tamanho, menor a qualidade. O vídeo original será preservado.|Enter the limit for Discord, X or another service. Smaller files reduce quality. Your original video stays intact.|Usa el límite de Discord, X u otro servicio. Un tamaño menor reduce la calidad. Se conserva el video original.
+BadLimit|Escolha um limite de 1 a 50.000 MB.|Choose a limit from 1 to 50,000 MB.|Elige un límite de 1 a 50.000 MB.
+BadMedia|Escolha um vídeo válido com duração conhecida.|Select a valid video with a known duration.|Elige un video válido con duración conocida.
+TooSmall|Limite muito baixo. Aumente o tamanho ou use um vídeo menor.|Limit too low. Increase it or use a shorter video.|Límite demasiado bajo. Auméntalo o usa un video más corto.
+Encoding|Comprimindo · etapa {0}/2 · {1} kbps|Compressing · pass {0}/2 · {1} kbps|Comprimiendo · paso {0}/2 · {1} kbps
+Compact|compactado|compressed|comprimido
+Trim|Recorte opcional · início e fim|Optional trim · start and end|Recorte opcional · inicio y fin
+BadTime|Use HH:MM:SS e fim após o início.|Use HH:MM:SS with end after start.|Usa HH:MM:SS con el fin posterior al inicio.
+LiveWord|Ao vivo|Live|En directo
+Record|Gravar ao vivo|Record live|Grabar en directo
+Recording|Gravando|Recording|Grabando
+LiveHelp|A gravação começa agora. Use “Parar e salvar” para concluir.|Recording starts now. Select “Stop and save” to finish.|Se grabará desde ahora. Pulsa «Parar y guardar» para terminar.
+ClipHelp|Clipe da Twitch · A qualidade depende da fonte.|Twitch clip · Quality depends on the source.|Clip de Twitch · La calidad depende del original.
+TwitchHelp|Cole um link de VOD, clipe ou canal ao vivo.|Paste a VOD, clip or live channel link.|Pega un enlace de VOD, clip o canal en directo.
+StopSave|Parar e salvar|Stop and save|Parar y guardar
+LiveFirst|Grave a live primeiro e comprima o arquivo salvo.|Record the live stream first, then compress the saved file.|Graba el directo primero y comprime el archivo guardado.
+Offline|Canal offline ou erro na gravação. Veja os detalhes.|Channel offline or recording failed. See details.|Canal sin conexión o error de grabación. Consulta los detalles.
+

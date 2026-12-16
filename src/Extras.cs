@@ -18,7 +18,7 @@ internal sealed partial class App {
     bool? savedContainer, savedDubs;
     string theme;
     int Rate {get {return new[]{96,128,160,192,256,320}.First(i=>Checked("K"+i));}}
-    bool Multi {get {return !Checked("Separate") && !(Checked("Audio") && Checked("M4a")) && Find<CheckBox>("Dubs").IsChecked==true;}}
+    bool Multi {get {return !Compression && !OnTwitch && !Checked("Separate") && !(Checked("Audio") && Checked("M4a")) && Find<CheckBox>("Dubs").IsChecked==true;}}
     void RefreshExtras(){
         bool a=Checked("Audio"), m=a && Checked("M4a"), s=Checked("Separate");
         Show("Rates",!m); Show("AacHint",m);

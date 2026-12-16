@@ -10,17 +10,17 @@ using System.Windows.Controls;
 using System.Web.Script.Serialization;
 using System.Reflection;
 
-[assembly: AssemblyVersion(Build.Number)]
+[assembly: AssemblyVersion("0.2.0.0")]
 [assembly: AssemblyInformationalVersion(Build.Number)]
 [assembly: AssemblyCompany("tuli")]
 
 internal static class Build {
     // Change only when the maintainer assigns a new release number.
-    public const string Number="0.1";
+    public const string Number="0.2b";
     public const string Releases="https://github.com/tulipzinha/YAYTD/releases";
     public const string Api="https://api.github.com/repos/tulipzinha/YAYTD/releases?per_page=100";
     internal static Version Parse(string tag) {
-        var match=Regex.Match(tag??"", @"^[vV]?(\d+\.\d+(?:\.\d+){0,2})(?:[-+][A-Za-z0-9.-]+)?$");
+        var match=Regex.Match(tag??"", @"^[vV]?(\d+\.\d+(?:\.\d+){0,2})(?:[bB]|[-+][A-Za-z0-9.-]+)?$");
         Version v;
         if(!match.Success || !Version.TryParse(match.Groups[1].Value,out v)) return null;
         return new Version(v.Major,v.Minor,Math.Max(0,v.Build),Math.Max(0,v.Revision));
@@ -60,7 +60,7 @@ internal sealed partial class App {
     bool checking;
     string notified;
     void InitUpdates(){
-        Label("Version").Text="v"+Build.Number+" beta";
+        Label("Version").Text="v"+Build.Number;
         Click("CheckRelease",delegate{CheckRelease(true);});
         Click("ReleasesLink",delegate{Open(Build.Releases);});
     }
@@ -88,3 +88,4 @@ internal sealed partial class App {
         }
     }
 }
+
