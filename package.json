@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.1.1",
+    "@tauri-apps/api": "^2.13.0",
+    "lucide-svelte": "^1.0.1",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "check": "svelte-check",
+    "desktop": "npm run build && cd src-tauri && cargo build --release",
+    "test": "node tests/ui.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-svelte": "^3.5.2"
+  }
+}

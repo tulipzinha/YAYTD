@@ -187,4 +187,16 @@ TwitchHelp|Cole um link de VOD, clipe ou canal ao vivo.|Paste a VOD, clip or liv
 StopSave|Parar e salvar|Stop and save|Parar y guardar
 LiveFirst|Grave a live primeiro e comprima o arquivo salvo.|Record the live stream first, then compress the saved file.|Graba el directo primero y comprime el archivo guardado.
 Offline|Canal offline ou erro na gravação. Veja os detalhes.|Channel offline or recording failed. See details.|Canal sin conexión o error de grabación. Consulta los detalles.
-
+FastOn|Ativar yt-dlp rápido|Enable fast yt-dlp|Activar yt-dlp rápido
+FastOff|Voltar ao yt-dlp padrão|Use default yt-dlp|Volver al yt-dlp predeterminado
+FastConfirm|Usar a edição oficial em pasta 2026.12.12? Baixa 24 MB na primeira vez e verifica o SHA-256. A primeira abertura pode demorar. O WinGet não atualiza esta cópia.|Use the official folder build 2026.12.12? Downloads 24 MB once and verifies SHA-256. First launch may be slow. WinGet does not update this copy.|¿Usar la versión oficial en carpeta 2026.12.12? Descarga 24 MB una vez y verifica SHA-256. El primer inicio puede tardar. WinGet no actualiza esta copia.
+FastError|Não foi possível configurar a edição rápida. Confira a conexão e as permissões da pasta.|Could not configure the fast build. Check your connection and folder permissions.|No se pudo configurar la versión rápida. Comprueba la conexión y los permisos de la carpeta.
+Support|Apoie a tuli aqui|Support tuli here|Apoya a tuli aquí
+CutButton|Recortar|Trim|Recortar
+CutHelp|Use MM:SS ou HH:MM:SS. Deixe o início vazio para começar do zero. O fim deve estar dentro do vídeo.|Enter MM:SS or HH:MM:SS. Leave start blank to begin at zero. Keep the end within the video.|Usa MM:SS o HH:MM:SS. Deja el inicio vacío para empezar desde cero. El final debe estar dentro del vídeo.
+CutStart|Início|Start|Inicio
+CutEnd|Fim|End|Fin
+CutLength|Duração do trecho|Clip duration|Duración del fragmento
+CutExample|Exemplo · 00:22:00 até 00:55:00 → 33 minutos|Example · 00:22:00 to 00:55:00 → 33 minutes|Ejemplo · 00:22:00 a 00:55:00 → 33 minutos
+CutClear|Vídeo inteiro|Full video|Vídeo completo
+CutApply|Aplicar recorte|Apply trim|Aplicar recorte

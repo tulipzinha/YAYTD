@@ -1,8 +1,12 @@
-*.exe
-*.tmp
-*.pdb
-settings.ini
+node_modules/
 dist/
+release/
+bench/
+src-tauri/target/
+src-tauri/gen/
+settings.ini
+*.exe
+*.log
 tools/
-.vs/
 .yaytd-*/
+
